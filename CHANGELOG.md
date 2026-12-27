@@ -1,5 +1,17 @@
 # Changelog
 
+## [26.148.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.147.0...v26.148.0) (2026-12-27)
+
+
+### Features
+
+* Smarli S-ZB-COV1-R251: expose `moving` state ([#14273](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14273)) ([57528d8](https://github.com/Koenkk/zigbee-herdsman-converters/commit/57528d83a0232e0e3e8c536d4f392cdd7b76daac))
+
+
+### Bug Fixes
+
+* Vimar 02973.B: hide cooling controls for heating-only thermostats ([#14290](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14290)) ([234afc8](https://github.com/Koenkk/zigbee-herdsman-converters/commit/234afc814a0353d429caf3d6cafaaaaedef744c7))
+
 ## [26.147.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.146.0...v26.147.0) (2026-12-27)
 
 
